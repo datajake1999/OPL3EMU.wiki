@@ -1,16 +1,40 @@
+<h1>What is MIDI?</h1>
+<p>
 Unlike formats such as WAV and MP3, which contain recordings of real instruments, MIDI is a set of instructions such as which instrument to use and which note to play. It is like sheet music for a computer. As a result, the same MIDI file played with a different setup will sound completely different.
+</p>
+<p>
 Most modern MIDI synthesizers use libraries of samples called sound fonts to generate sound. OPL3EMU on the other hand, generates all sound from scratch by emulating the Yamaha OPL3 FM synthesis chip.
-The OPL3 doesn't support MIDI on its own, so software will have to convert MIDI commands into OPL3 commands.
-Many programs can do this, but the most notable ones are the Apogee sound system, DMX from Doom, and Windows 9x's sound blaster 16 driver.
-This project accurately emulates All of these.
-After the MIDI commands are converted into OPL3 commands, the commands are sent to an OPL3 emulator.
-By default, the Nuked OPL3 emulator is used. This is the most accurate OPL3 emulator. As a result, this emulator core uses the most CPU. If your system can't handle the Nuked emulator that well, or if you just want to try a different core, you can switch to the DOSBox or MAME OPL3 emulators.
-These emulators aren't quite as accurate as Nuked, but they use less CPU.
-The driver can also write to a hardware chip, provided that you install inpout32.dll (inpoutx64.dll for 64-bit applications).
-If you want to get hardware OPL3 on a modern system, try getting a PCI or PCI express sound card with the CMI8738 chipset.
+</p>
+<h1>What is FM synthesis?</h1>
+<p>
+FM synthesis is frequency modulation synthesis. Basicly, the frequency of a waveform is modulated by the frequency of another waveform to generate sound. The YMF262 was one such type of synthesizer. It was found in pc sound cards such as the sound blaster 16.
+</h2>How are MIDI and the OPL3 related?</h2>
+<p>
+The OPL3 doesn't support MIDI on its own, so software will have to convert MIDI commands into OPL3 commands. Many programs can do this, but the most notable ones are the Apogee sound system, DMX from Doom, and Windows 9x's sound blaster 16 driver. This project accurately emulates All of these.
+</p>
+<h2>What can this driver do?</h2>
+<p>
+Since most modern computers don't have an OPL3 chip, emulation is required
+By default, the Nuked OPL3 emulator is used. This is the most accurate OPL3 emulator. As a result, this emulator core uses the most CPU. If your system can't handle the Nuked emulator that well, or if you just want to try a different core, you can switch to the DOSBox or MAME OPL3 emulators. These emulators aren't quite as accurate as Nuked, but they use less CPU.
+</p>
+<p>
+The driver can also write to a hardware chip, provided that you install inpout32.dll (inpoutx64.dll for 64-bit applications). If you want to get hardware OPL3 on a modern system, try getting a PCI or PCI express sound card with the CMI8738 chipset.
 The  OPL3 synth can be found at the I/O address of your card + 50. In my case, my CMI8738 is at address E000, so the FM synth is at E050.
+</p>
+<p>
 The driver can also write the audio output of the emulator to a WAV file, as well as the OPL3 commands to a VGM file.
+</p>
+<h3>Notes about audio</h3>
+<p>
+The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses this sample rate to get the most accurate output. The driver can resample to another sample rate, but this can lead to artifacts in the audio output.
+</p>
+<p>
+By default, the driver uses a buffer size of 100 MS and a chunk size of 10 MS. This should b ideal for most situations. If you are getting choppy audio, try increasing the buffer and chunk sizes.
+</p>
+<h2>System requirements</h2>
+<p>
 This driver runs on Windows 2000 or newer. The driver supports X86, X64, and IA64 platforms. However, I don't have any IA64  machines to verify that the driver works properly, but if someone has an IA64 machine, they can install the driver to test it.
+</p>
+<p>
 If you are on Windows vista or later, you can install a MIDI Selector tool along with the driver. This is because MIDI Mapper was removed from the Control Panel in Windows Vista. In windows 8, Midi Mapper was removed completely. As a result, MIDI Selector will only select the default MIDI device used by Windows Media Player.
-
-
+</p>
