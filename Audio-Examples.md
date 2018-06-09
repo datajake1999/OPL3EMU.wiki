@@ -4,15 +4,17 @@
 canyon.mid
 </p>
 <audio controls preload>
-<source src="files/canyon.ogg"></source>
+<source src="canyon.ogg"></source>
 </audio>
+<p>
 clouds.mid
 </p>
 <audio controls preload>
-<source src="files/clouds.ogg"></source>
+<source src="clouds.ogg"></source>
 </audio>
+<p>
 passport.mid
 </p>
 <audio controls preload>
-<source src="files/passport.ogg"></source>
+<source src="passport.ogg"></source>
 </audio>
