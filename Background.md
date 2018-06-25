@@ -1,6 +1,6 @@
 <h1>What is MIDI?</h1>
 <p>
-Unlike formats such as WAV and MP3, which contain recordings of real instruments, MIDI is a set of instructions such as which instrument to use and which note to play. It is like sheet music for a computer. As a result, the same MIDI file played with a different setup will sound completely different.
+Unlike formats such as WAV and MP3, which contain recorded audio, MIDI is a set of instructions such as which instrument to use and which note to play. It is like sheet music for a computer. As a result, the same MIDI file played with a different setup will sound completely different.
 </p>
 <p>
 Most modern MIDI synthesizers use libraries of samples called sound fonts to generate sound. OPL3EMU on the other hand, generates all sound from scratch by emulating the Yamaha OPL3 FM synthesis chip.
