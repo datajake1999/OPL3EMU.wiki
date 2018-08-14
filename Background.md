@@ -20,7 +20,10 @@ Since most modern computers don't have an OPL3 chip, emulation is required. By d
 The driver can also write to a hardware chip, provided that you install inpout32.dll (inpoutx64.dll for 64-bit applications). If you want to get hardware OPL3 on a modern system, try getting a PCI or PCI express sound card with the CMI8738 chipset. If you have a CMI8738 card, the  OPL3 synth can be found at the I/O address of your card + 50. In my case, my CMI8738 is at address E000, so the OPL3 synth is at E050.
 </p>
 <p>
-As of the latest release, the driver can send the commands to a parallel port as well. If you have a PCI or PCI express parallel port card, you should send the commands to the I/O address of that card. For example, my PCI express parallel port is at address D010, so I would configure the driver to send the commands to that address.
+The driver can send the commands to a parallel port as well. If you have a PCI or PCI express parallel port card, you should send the commands to the I/O address of that card. For example, my PCI express parallel port is at address D010, so I would configure the driver to send the commands to that address.
+</p>
+<p>
+If your hardware is up and running propperly, you can silence the emulation if you only want to here the output of your hardware.
 </p>
 <p>
 The driver can also write the audio output of the emulator to a WAV file, as well as the OPL3 commands to a VGM file.
