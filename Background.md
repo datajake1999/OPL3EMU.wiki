@@ -35,6 +35,12 @@ The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses
 <p>
 By default, the driver uses a buffer size of 100 MS and a chunk size of 10 MS. This should b ideal for most systems. However, you can get choppy audio on some systems. If you are getting choppy audio, try increasing the buffer and chunk sizes.
 </p>
+<p>
+You can apply basic effects to the audio. These are mono mixdown, surround sound, and a bit crusher that has various dithering modes.
+</p>
+<p>
+You can also set a number of MS to wait before shutting down the synth. This is useful if you want to let a note fully release before the MIDI application closes the driver.
+</p>
 <h2>System requirements</h2>
 <p>
 This driver runs on Windows 2000 or newer. The driver supports X86, X64, and IA64 platforms. However, I don't have any IA64  machines to verify that the driver works properly, but if someone has an IA64 machine, they can install the driver to test it.
