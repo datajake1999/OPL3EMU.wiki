@@ -46,5 +46,5 @@ You can also set a number of MS to wait before shutting down the synth. This is 
 This driver runs on Windows 2000 or newer. The driver supports X86, X64, and IA64 platforms. However, I don't have any IA64  machines to verify that the driver works properly, but if someone has an IA64 machine, they can install the driver to test it.
 </p>
 <p>
-If you are on Windows vista or later, you can install a MIDI Selector tool along with the driver. This is because MIDI Mapper was removed from the Control Panel in Windows Vista. In windows 8, Midi Mapper was removed completely. As a result, MIDI Selector will only select the default MIDI device used by Windows Media Player.
+If you are on Windows vista or later, you can install a MIDI Selector tool along with the driver. This is because MIDI Mapper was removed from the Control Panel in Windows Vista. In windows 8, Midi Mapper was removed completely. As a result, MIDI Selector will only select the default MIDI device used by Windows Media Player if you are on Windows 8 or later.
 </p>
