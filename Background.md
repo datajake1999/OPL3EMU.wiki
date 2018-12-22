@@ -48,3 +48,22 @@ This driver runs on Windows 2000 or newer. The driver supports X86, X64, and IA6
 <p>
 If you are on Windows vista or later, you can install a MIDI Selector tool along with the driver. This is because MIDI Mapper was removed from the Control Panel in Windows Vista. In windows 8, Midi Mapper was removed completely. As a result, MIDI Selector will only select the default MIDI device used by Windows Media Player if you are on Windows 8 or later.
 </p>
+<h1>More Information</h1>
+<p>
+This project is based on the Windows OPL3 drivers found at <a href="https://www.vogons.org/viewtopic.php?f=9&t=36667">This Vogons thread</a>
+</p>
+<p>
+The Apogee, Doom and Windows OPL3 synths use the same version of fmopl3lib, which I added a lot of features to. The Extended Doom OPL3 synth simply uses a version of Nuked OPL3 which has the ability to do full stereo panning and a different sample output method which allows emulation of multiple OPL3 chips. I was unable to port my additional features to the extended version of fmopl3lib.
+</p>
+<p>
+The Windows OPL3 synth has built in patches. The Doom OPL3 synth requires a genmidi.op2 file in C:\OPLSynth. The Apogee OPL3 synth has built in patches, but you can copy a custom patch as apogee.tmb in C:\OPLSynth.
+</p>
+<p>
+I have included many OPL patches in this project. I got them from various sources on the internet.
+</p>
+<p>
+The only modification I made to synthlib was adding a close function, which calls my fm_close function of fmopl3lib. I added this to close WAV and VGM files and close hardware access.
+</p>
+<p>
+The original hardware playback and VGM logging code was from <a href="https://bitbucket.org/djtubig-malicex/opl3-synth-driver/src/master/">another fork of an older version of the Windows OPL3 synth</a>
+</p>
