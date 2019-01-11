@@ -67,3 +67,6 @@ The only modification I made to synthlib was adding a close function, which call
 <p>
 The original hardware playback and VGM logging code was from <a href="https://bitbucket.org/djtubig-malicex/opl3-synth-driver/src/master/">another fork of an older version of the Windows OPL3 synth</a>
 </p>
+<p>
+The code for the HQ resampler was from <a href="https://bitbucket.org/losnoco/foo_midi/src/master/">the foo_midi project</a>
+</p>
