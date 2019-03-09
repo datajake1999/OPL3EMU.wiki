@@ -62,7 +62,7 @@ The Windows OPL3 synth has built in patches. The Doom OPL3 synth requires a genm
 I have included many OPL patches in this project. I got them from various sources on the internet.
 </p>
 <p>
-The only modification I made to synthlib was adding a close function, which calls my fm_close function of fmopl3lib. I added this to close WAV and VGM files and close hardware access.
+The only modification I made to synthlib was adding a midi_close function, which calls my fm_close function of fmopl3lib. I added this to close WAV files, VGM files, and hardware access.
 </p>
 <p>
 The original hardware playback and VGM logging code was from <a href="https://bitbucket.org/djtubig-malicex/opl3-synth-driver/src/master/">another fork of an older version of the Windows OPL3 synth</a>
