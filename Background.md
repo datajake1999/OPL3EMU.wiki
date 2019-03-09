@@ -17,10 +17,10 @@ The OPL3 doesn't support MIDI on its own, so software will have to convert MIDI 
 Since most modern computers don't have an OPL3 chip, emulation is required. By default, the Nuked OPL3 emulator is used. This is the most accurate OPL3 emulator. As a result, this emulator core uses the most CPU. If your system can't handle the Nuked emulator that well, or if you just want to try a different core, you can switch to the DOSBox or MAME OPL3 emulators. These emulators aren't quite as accurate as Nuked, but they use less CPU.
 </p>
 <p>
-The driver can also write to a hardware chip, provided that you install inpout32.dll (inpoutx64.dll for 64-bit applications). If you want to get hardware OPL3 on a modern system, try getting a PCI or PCI express sound card with the CMI8738 chipset. If you have a CMI8738 card, the  OPL3 synth can be found at the I/O address of your card + 0x50. In my case, my CMI8738 is at address E000, so the OPL3 synth is at E050.
+The driver can also write to a hardware chip, provided that you install inpout32.dll (inpoutx64.dll for 64-bit applications). If you want to get hardware OPL3 on a modern system, try getting a PCI or PCI express sound card with the CMI8738 chipset. If you have a CMI8738 card, the  OPL3 synth can be found at the base I/O address of your card + 0x50. In my case, my CMI8738 is at address E000, so the OPL3 synth is at E050.
 </p>
 <p>
-The driver can send the commands to a parallel port as well. If you have a PCI or PCI express parallel port card, you should send the commands to the I/O address of that card. For example, my PCI express parallel port is at address D010, so I would configure the driver to send the commands to that address.
+The driver can send the commands to a parallel port as well. If you have a PCI or PCI express parallel port card, you should send the commands to the base I/O address of that card. For example, my PCI express parallel port is at address D010, so I would configure the driver to send the commands to that address.
 </p>
 <p>
 If your hardware is up and running propperly, you can silence the emulation if you only want to hear the output of your hardware.
