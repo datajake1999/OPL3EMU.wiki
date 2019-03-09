@@ -30,7 +30,7 @@ The driver can also write the audio output of the emulator to a WAV file, as wel
 </p>
 <h3>Notes about audio</h3>
 <p>
-The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses this sample rate to get the most accurate output. The driver can be configured to resample the audio to another sample rate, but this can lead to artifacts in the audio output. There is also a high quality resampler that you can enable that does better resampling than what the emulators use internally.
+The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses this sample rate to get the most accurate output. The OPL3 emulators can be configured to use another sample rate, but this can lead to artifacts in the audio output. There is also a high quality resampler that you can enable that internally runs the emulation at 49716 HZ, then resamples the audio to another sample rate.
 </p>
 <p>
 By default, the driver uses a buffer size of 100 MS and a chunk size of 10 MS. This should b ideal for most systems. However, you can get choppy audio on some systems. If you are getting choppy audio, try increasing the buffer and chunk sizes.
@@ -62,7 +62,7 @@ The Windows OPL3 synth has built in patches. The Doom OPL3 synth requires a genm
 I have included many OPL patches in this project. I got them from various sources on the internet.
 </p>
 <p>
-The only modification I made to synthlib was adding a midi_close function, which calls my fm_close function of fmopl3lib. I added this to close WAV files, VGM files, and hardware access.
+The only modification I made to synthlib was adding a midi_close function, which calls my fm_close function of fmopl3lib. I added this to close the resampler, WAV files, VGM files, and hardware access.
 </p>
 <p>
 The original hardware playback and VGM logging code was from <a href="https://bitbucket.org/djtubig-malicex/opl3-synth-driver/src/master/">another fork of an older version of the Windows OPL3 synth</a>
