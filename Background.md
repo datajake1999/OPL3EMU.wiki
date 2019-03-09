@@ -30,7 +30,7 @@ The driver can also write the audio output of the emulator to a WAV file, as wel
 </p>
 <h3>Notes about audio</h3>
 <p>
-The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses this sample rate to get the most accurate output. The OPL3 emulators can be configured to use another sample rate, but this can lead to artifacts in the audio output. There is also a high quality resampler that you can enable that internally runs the emulation at 49716 HZ, then resamples the audio to another sample rate.
+The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses this sample rate to get the most accurate output. The emulation can be configured to use another sample rate, but this can lead to artifacts in the audio output. There is also a high quality resampler that you can enable that internally runs the emulation at 49716 HZ, then resamples the audio to the desired sample rate.
 </p>
 <p>
 By default, the driver uses a buffer size of 100 MS and a chunk size of 10 MS. This should b ideal for most systems. However, you can get choppy audio on some systems. If you are getting choppy audio, try increasing the buffer and chunk sizes.
