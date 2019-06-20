@@ -14,7 +14,7 @@ The OPL3 doesn't support MIDI on its own, so software will have to convert MIDI 
 </p>
 <h2>What can this driver do?</h2>
 <p>
-Since most modern computers don't have an OPL3 chip, emulation is required. By default, the Nuked OPL3 emulator is used. This is the most accurate OPL3 emulator. As a result, this emulator core uses the most CPU. If your system can't handle the Nuked emulator that well, or if you just want to try a different core, you can switch to the DOSBox or MAME OPL3 emulators. These emulators aren't quite as accurate as Nuked, but they use less CPU.
+Since most modern computers don't have an OPL3 chip, emulation is required. By default, the Nuked OPL3 emulator is used. This is the most accurate OPL3 emulator. As a result, this emulator core uses the most CPU. If your system can't handle the Nuked emulator that well, or if you just want to try a different core, you can switch to the DOSBox, MAME, Java, or Opal OPL3 emulators. These emulators aren't quite as accurate as Nuked, but they use less CPU.
 </p>
 <p>
 The driver can also write to a hardware chip, provided that you install inpout32.dll (inpoutx64.dll for 64-bit applications). If you want to get hardware OPL3 on a modern system, try getting a PCI or PCI express sound card with the CMI8738 chipset. If you have a CMI8738 card, the  OPL3 synth can be found at the base I/O address of your card + 0x50. In my case, my CMI8738 is at address E000, so the OPL3 synth is at E050.
@@ -23,7 +23,7 @@ The driver can also write to a hardware chip, provided that you install inpout32
 The driver can send the commands to a parallel port as well. If you have a PCI or PCI express parallel port card, you should send the commands to the base I/O address of that card. For example, my PCI express parallel port is at address D010, so I would configure the driver to send the commands to that address.
 </p>
 <p>
-If your hardware is up and running propperly, you can silence the emulation if you only want to hear the output of your hardware.
+If your hardware is up and running properly, you can silence the emulation if you only want to hear the output of your hardware.
 </p>
 <p>
 The driver can also write the audio output of the emulator to a WAV file, as well as the OPL3 commands to a VGM file.
@@ -36,7 +36,7 @@ The OPL3 uses an unusual sample rate of 49716 HZ. By default, the emulation uses
 By default, the driver uses a buffer size of 100 MS and a chunk size of 10 MS. This should b ideal for most systems. However, you can get choppy audio on some systems. If you are getting choppy audio, try increasing the buffer and chunk sizes.
 </p>
 <p>
-You can apply a few basic effects to the audio. These are stereo swap, mono mixdown, surround sound, a bit crusher that has various dithering modes, and a limiter that limits the maximum amplitude allowed in the final output.
+You can apply a few basic effects to the audio. These are stereo swap, mono mixdown, surround sound, a bit crusher that has various dithering modes, a limiter that limits the maximum amplitude allowed in the final output, and reverb.
 </p>
 <p>
 You can also set a number of MS to wait before shutting down the synth. This is useful if you want to let a note fully release before the MIDI application closes the driver.
